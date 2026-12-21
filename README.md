@@ -6,6 +6,16 @@
 
 当前规则测试：`npm test`（只需 Node，不需要先安装依赖）。`tests/v211-rules.test.cjs`、`tests/v22-rules.test.cjs` 为相应旧版的回归记录，包含后来按反馈移除的落脚动作等旧行为；不属于 v2.2.1 的验收集。
 
+## 实机截图
+
+**对战：** Claude 在夜灯终点站以轻拳命中千问。
+
+![夜灯对决实机：Claude 对千问](docs/screenshots/battle.jpg)
+
+**选角：** 八位 AI 娘均可选，支持对电脑、本地双人和练习。
+
+![夜灯对决八人选角界面](docs/screenshots/selection.jpg)
+
 ## V2.2.1 更新
 
 近身命中后连续点按轻拳，可从第三段接回下一套首拳，不再强制多插一个落脚动作；步态图也已更新。
