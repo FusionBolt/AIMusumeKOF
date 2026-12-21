@@ -1,0 +1,1429 @@
+{
+  "id": "chatgpt",
+  "sheetVersion": 2,
+  "artMode": "new individually illustrated side-view cels",
+  "image": "atlas.png",
+  "facing": "right",
+  "canvas": [
+    2754,
+    1889
+  ],
+  "standHeight": 456,
+  "worldStandHeight": 282,
+  "sampleScale": 0.61842105,
+  "fps": 60,
+  "sprites": {
+    "idle:1": {
+      "rect": [
+        5,
+        5,
+        335,
+        464
+      ],
+      "origin": [
+        194,
+        457
+      ],
+      "anchors": {
+        "hurt": [
+          125,
+          77,
+          262,
+          378
+        ]
+      },
+      "source": "base.png",
+      "sourceCell": [
+        85,
+        7,
+        436,
+        487
+      ],
+      "visibleSize": [
+        325,
+        453
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          331,
+          461
+        ],
+        "falloffRepair": 2677,
+        "sourceMargin": 9,
+        "removedPixelCount": 2472
+      },
+      "scale": 0.989154
+    },
+    "lp:2": {
+      "rect": [
+        345,
+        5,
+        359,
+        460
+      ],
+      "origin": [
+        226,
+        453
+      ],
+      "anchors": {
+        "hurt": [
+          134,
+          76,
+          281,
+          375
+        ],
+        "hit": [
+          350,
+          92
+        ]
+      },
+      "source": "base.png",
+      "sourceCell": [
+        580,
+        10,
+        955,
+        485
+      ],
+      "visibleSize": [
+        349,
+        448
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          355,
+          457
+        ],
+        "falloffRepair": 3061,
+        "sourceMargin": 9,
+        "removedPixelCount": 2415
+      },
+      "scale": 0.989154
+    },
+    "lk:2": {
+      "rect": [
+        709,
+        5,
+        424,
+        447
+      ],
+      "origin": [
+        245,
+        440
+      ],
+      "anchors": {
+        "hurt": [
+          158,
+          74,
+          333,
+          364
+        ],
+        "hit": [
+          414,
+          278
+        ]
+      },
+      "source": "base.png",
+      "sourceCell": [
+        1085,
+        20,
+        1526,
+        482
+      ],
+      "visibleSize": [
+        414,
+        435
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          421,
+          444
+        ],
+        "falloffRepair": 2754,
+        "sourceMargin": 9,
+        "removedPixelCount": 2382
+      },
+      "scale": 0.989154
+    },
+    "hp:2": {
+      "rect": [
+        1138,
+        5,
+        423,
+        463
+      ],
+      "origin": [
+        245,
+        457
+      ],
+      "anchors": {
+        "hurt": [
+          158,
+          77,
+          332,
+          377
+        ],
+        "hit": [
+          412,
+          76
+        ]
+      },
+      "source": "base.png",
+      "sourceCell": [
+        36,
+        527,
+        475,
+        1006
+      ],
+      "visibleSize": [
+        412,
+        452
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          420,
+          460
+        ],
+        "falloffRepair": 3399,
+        "sourceMargin": 9,
+        "removedPixelCount": 3182
+      },
+      "scale": 0.989154
+    },
+    "hk:2": {
+      "rect": [
+        1566,
+        5,
+        403,
+        469
+      ],
+      "origin": [
+        233,
+        463
+      ],
+      "anchors": {
+        "hurt": [
+          150,
+          78,
+          316,
+          382
+        ],
+        "hit": [
+          395,
+          85
+        ]
+      },
+      "source": "base.png",
+      "sourceCell": [
+        574,
+        518,
+        992,
+        1004
+      ],
+      "visibleSize": [
+        392,
+        459
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          399,
+          466
+        ],
+        "falloffRepair": 3055,
+        "sourceMargin": 9,
+        "removedPixelCount": 2946
+      },
+      "scale": 0.989154
+    },
+    "guard:1": {
+      "rect": [
+        1974,
+        5,
+        366,
+        464
+      ],
+      "origin": [
+        212,
+        459
+      ],
+      "anchors": {
+        "hurt": [
+          136,
+          77,
+          287,
+          378
+        ]
+      },
+      "source": "base.png",
+      "sourceCell": [
+        1082,
+        522,
+        1463,
+        1003
+      ],
+      "visibleSize": [
+        355,
+        454
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          362,
+          461
+        ],
+        "falloffRepair": 3022,
+        "sourceMargin": 9,
+        "removedPixelCount": 2515
+      },
+      "scale": 0.989154
+    },
+    "c_lp:2": {
+      "rect": [
+        2345,
+        5,
+        371,
+        318
+      ],
+      "origin": [
+        213,
+        312
+      ],
+      "anchors": {
+        "hurt": [
+          124,
+          54,
+          305,
+          258
+        ],
+        "hit": [
+          365,
+          141
+        ]
+      },
+      "source": "crouch.png",
+      "sourceCell": [
+        40,
+        88,
+        589,
+        561
+      ],
+      "visibleSize": [
+        361,
+        308
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          531,
+          454
+        ],
+        "falloffRepair": 2466,
+        "sourceMargin": 9,
+        "removedPixelCount": 6589
+      },
+      "scale": 0.682996
+    },
+    "c_lk:2": {
+      "rect": [
+        5,
+        479,
+        409,
+        307
+      ],
+      "origin": [
+        124,
+        299
+      ],
+      "anchors": {
+        "hurt": [
+          136,
+          52,
+          337,
+          249
+        ],
+        "hit": [
+          397,
+          291
+        ]
+      },
+      "source": "crouch.png",
+      "sourceCell": [
+        625,
+        102,
+        1231,
+        559
+      ],
+      "visibleSize": [
+        398,
+        297
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          587,
+          438
+        ],
+        "falloffRepair": 2406,
+        "sourceMargin": 9,
+        "removedPixelCount": 6872
+      },
+      "scale": 0.682996
+    },
+    "c_hp:2": {
+      "rect": [
+        419,
+        479,
+        344,
+        337
+      ],
+      "origin": [
+        234,
+        328
+      ],
+      "anchors": {
+        "hurt": [
+          115,
+          57,
+          283,
+          274
+        ],
+        "hit": [
+          328,
+          31
+        ]
+      },
+      "source": "crouch.png",
+      "sourceCell": [
+        34,
+        678,
+        545,
+        1177
+      ],
+      "visibleSize": [
+        334,
+        327
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          492,
+          481
+        ],
+        "falloffRepair": 2587,
+        "sourceMargin": 9,
+        "removedPixelCount": 8600
+      },
+      "scale": 0.682996
+    },
+    "c_hk:2": {
+      "rect": [
+        768,
+        479,
+        457,
+        291
+      ],
+      "origin": [
+        179,
+        282
+      ],
+      "anchors": {
+        "hurt": [
+          152,
+          49,
+          377,
+          236
+        ],
+        "hit": [
+          446,
+          256
+        ]
+      },
+      "source": "crouch.png",
+      "sourceCell": [
+        568,
+        742,
+        1244,
+        1176
+      ],
+      "visibleSize": [
+        447,
+        281
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          657,
+          414
+        ],
+        "falloffRepair": 2888,
+        "sourceMargin": 9,
+        "removedPixelCount": 9069
+      },
+      "scale": 0.682996
+    },
+    "walk:1": {
+      "rect": [
+        1230,
+        479,
+        389,
+        464
+      ],
+      "origin": [
+        224,
+        457
+      ],
+      "anchors": {
+        "hurt": [
+          145,
+          77,
+          305,
+          378
+        ],
+        "plant": [
+          330.0,
+          457
+        ]
+      },
+      "source": "movement.png",
+      "sourceCell": [
+        34,
+        7,
+        375,
+        410
+      ],
+      "visibleSize": [
+        378,
+        452
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          322,
+          385
+        ],
+        "falloffRepair": 1097,
+        "sourceMargin": 9,
+        "removedPixelCount": 3848
+      },
+      "scale": 1.184416
+    },
+    "walk:2": {
+      "rect": [
+        1624,
+        479,
+        350,
+        464
+      ],
+      "origin": [
+        182,
+        456
+      ],
+      "anchors": {
+        "hurt": [
+          131,
+          77,
+          274,
+          378
+        ],
+        "plant": [
+          187.0,
+          456
+        ]
+      },
+      "source": "movement.png",
+      "sourceCell": [
+        455,
+        6,
+        763,
+        410
+      ],
+      "visibleSize": [
+        337,
+        452
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          289,
+          385
+        ],
+        "falloffRepair": 1107,
+        "sourceMargin": 9,
+        "removedPixelCount": 4118
+      },
+      "scale": 1.184416
+    },
+    "walk:3": {
+      "rect": [
+        1979,
+        479,
+        392,
+        464
+      ],
+      "origin": [
+        228,
+        457
+      ],
+      "anchors": {
+        "hurt": [
+          146,
+          77,
+          307,
+          378
+        ],
+        "plant": [
+          336.0,
+          457
+        ]
+      },
+      "source": "movement.png",
+      "sourceCell": [
+        876,
+        6,
+        1219,
+        410
+      ],
+      "visibleSize": [
+        381,
+        452
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          324,
+          385
+        ],
+        "falloffRepair": 1205,
+        "sourceMargin": 9,
+        "removedPixelCount": 4023
+      },
+      "scale": 1.184416
+    },
+    "walk:4": {
+      "rect": [
+        2376,
+        479,
+        373,
+        470
+      ],
+      "origin": [
+        204,
+        464
+      ],
+      "anchors": {
+        "hurt": [
+          139,
+          78,
+          292,
+          383
+        ],
+        "plant": [
+          119.0,
+          463
+        ]
+      },
+      "source": "movement.png",
+      "sourceCell": [
+        32,
+        420,
+        358,
+        829
+      ],
+      "visibleSize": [
+        360,
+        459
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          308,
+          390
+        ],
+        "falloffRepair": 1278,
+        "sourceMargin": 9,
+        "removedPixelCount": 3502
+      },
+      "scale": 1.184416
+    },
+    "crouch:1": {
+      "rect": [
+        5,
+        954,
+        374,
+        343
+      ],
+      "origin": [
+        216,
+        336
+      ],
+      "anchors": {
+        "hurt": [
+          125,
+          58,
+          308,
+          279
+        ]
+      },
+      "source": "movement.png",
+      "sourceCell": [
+        437,
+        511,
+        765,
+        813
+      ],
+      "visibleSize": [
+        362,
+        332
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          309,
+          283
+        ],
+        "falloffRepair": 1097,
+        "sourceMargin": 9,
+        "removedPixelCount": 3696
+      },
+      "scale": 1.184416
+    },
+    "jump:2": {
+      "rect": [
+        384,
+        954,
+        426,
+        393
+      ],
+      "origin": [
+        227,
+        385
+      ],
+      "anchors": {
+        "hurt": [
+          159,
+          66,
+          334,
+          320
+        ]
+      },
+      "source": "movement.png",
+      "sourceCell": [
+        858,
+        417,
+        1229,
+        760
+      ],
+      "visibleSize": [
+        412,
+        379
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          353,
+          325
+        ],
+        "falloffRepair": 1269,
+        "sourceMargin": 9,
+        "removedPixelCount": 4892
+      },
+      "scale": 1.184416
+    },
+    "hit:1": {
+      "rect": [
+        815,
+        954,
+        420,
+        458
+      ],
+      "origin": [
+        243,
+        450
+      ],
+      "anchors": {
+        "hurt": [
+          156,
+          76,
+          329,
+          373
+        ]
+      },
+      "source": "movement.png",
+      "sourceCell": [
+        27,
+        842,
+        394,
+        1241
+      ],
+      "visibleSize": [
+        408,
+        446
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          348,
+          380
+        ],
+        "falloffRepair": 1320,
+        "sourceMargin": 9,
+        "removedPixelCount": 5421
+      },
+      "scale": 1.184416
+    },
+    "roll:1": {
+      "rect": [
+        1240,
+        954,
+        349,
+        310
+      ],
+      "origin": [
+        189,
+        303
+      ],
+      "anchors": {
+        "hurt": [
+          130,
+          52,
+          273,
+          252
+        ]
+      },
+      "source": "movement.png",
+      "sourceCell": [
+        475,
+        933,
+        781,
+        1206
+      ],
+      "visibleSize": [
+        335,
+        297
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          288,
+          255
+        ],
+        "falloffRepair": 688,
+        "sourceMargin": 9,
+        "removedPixelCount": 2193
+      },
+      "scale": 1.184416
+    },
+    "down:1": {
+      "rect": [
+        1594,
+        954,
+        473,
+        207
+      ],
+      "origin": [
+        250,
+        200
+      ],
+      "anchors": {
+        "hurt": [
+          185,
+          16,
+          362,
+          183
+        ]
+      },
+      "source": "movement.png",
+      "sourceCell": [
+        837,
+        1021,
+        1249,
+        1208
+      ],
+      "visibleSize": [
+        461,
+        196
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          393,
+          168
+        ],
+        "falloffRepair": 974,
+        "sourceMargin": 9,
+        "removedPixelCount": 2859
+      },
+      "scale": 1.184416
+    },
+    "intro:1": {
+      "rect": [
+        2072,
+        954,
+        280,
+        464
+      ],
+      "origin": [
+        172,
+        458
+      ],
+      "anchors": {
+        "hurt": [
+          105,
+          77,
+          219,
+          378
+        ]
+      },
+      "source": "special.png",
+      "sourceCell": [
+        68,
+        0,
+        378,
+        506
+      ],
+      "visibleSize": [
+        268,
+        454
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          292,
+          489
+        ],
+        "falloffRepair": 2619,
+        "sourceMargin": 8,
+        "removedPixelCount": 5065
+      },
+      "scale": 0.932515
+    },
+    "victory:1": {
+      "rect": [
+        2357,
+        954,
+        353,
+        465
+      ],
+      "origin": [
+        214,
+        458
+      ],
+      "anchors": {
+        "hurt": [
+          132,
+          77,
+          277,
+          379
+        ]
+      },
+      "source": "special.png",
+      "sourceCell": [
+        549,
+        0,
+        937,
+        507
+      ],
+      "visibleSize": [
+        341,
+        454
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          370,
+          490
+        ],
+        "falloffRepair": 2840,
+        "sourceMargin": 8,
+        "removedPixelCount": 6288
+      },
+      "scale": 0.932515
+    },
+    "special:1": {
+      "rect": [
+        5,
+        1424,
+        360,
+        443
+      ],
+      "origin": [
+        208,
+        436
+      ],
+      "anchors": {
+        "hurt": [
+          134,
+          74,
+          282,
+          361
+        ]
+      },
+      "source": "special.png",
+      "sourceCell": [
+        1050,
+        22,
+        1446,
+        506
+      ],
+      "visibleSize": [
+        349,
+        431
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          377,
+          466
+        ],
+        "falloffRepair": 2840,
+        "sourceMargin": 9,
+        "removedPixelCount": 5605
+      },
+      "scale": 0.932515
+    },
+    "special:2": {
+      "rect": [
+        370,
+        1424,
+        444,
+        448
+      ],
+      "origin": [
+        257,
+        441
+      ],
+      "anchors": {
+        "hurt": [
+          165,
+          74,
+          348,
+          365
+        ],
+        "hit": [
+          418,
+          143
+        ]
+      },
+      "source": "special.png",
+      "sourceCell": [
+        10,
+        522,
+        497,
+        1012
+      ],
+      "visibleSize": [
+        433,
+        436
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          468,
+          472
+        ],
+        "falloffRepair": 3741,
+        "sourceMargin": 9,
+        "removedPixelCount": 9144
+      },
+      "scale": 0.932515
+    },
+    "special:3": {
+      "rect": [
+        819,
+        1424,
+        356,
+        457
+      ],
+      "origin": [
+        206,
+        450
+      ],
+      "anchors": {
+        "hurt": [
+          133,
+          76,
+          279,
+          372
+        ]
+      },
+      "source": "special.png",
+      "sourceCell": [
+        547,
+        511,
+        940,
+        1011
+      ],
+      "visibleSize": [
+        347,
+        445
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          373,
+          482
+        ],
+        "falloffRepair": 3014,
+        "sourceMargin": 9,
+        "removedPixelCount": 6463
+      },
+      "scale": 0.932515
+    },
+    "idle:2": {
+      "rect": [
+        1180,
+        1424,
+        381,
+        460
+      ],
+      "origin": [
+        220,
+        453
+      ],
+      "anchors": {
+        "hurt": [
+          142,
+          76,
+          299,
+          375
+        ]
+      },
+      "source": "special.png",
+      "sourceCell": [
+        1060,
+        511,
+        1479,
+        1014
+      ],
+      "visibleSize": [
+        370,
+        448
+      ],
+      "alphaNote": {
+        "originalVisible": [
+          400,
+          485
+        ],
+        "falloffRepair": 3110,
+        "sourceMargin": 9,
+        "removedPixelCount": 6840
+      },
+      "scale": 0.932515
+    }
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        {
+          "sprite": "idle:1",
+          "ticks": 25
+        },
+        {
+          "sprite": "idle:2",
+          "ticks": 35
+        }
+      ],
+      "loop": true,
+      "count": 2,
+      "durationTicks": 60
+    },
+    "lp": {
+      "frames": [
+        {
+          "sprite": "idle:1",
+          "ticks": 3
+        },
+        {
+          "sprite": "lp:2",
+          "ticks": 3
+        },
+        {
+          "sprite": "idle:1",
+          "ticks": 9
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 15
+    },
+    "lk": {
+      "frames": [
+        {
+          "sprite": "idle:1",
+          "ticks": 5
+        },
+        {
+          "sprite": "lk:2",
+          "ticks": 4
+        },
+        {
+          "sprite": "idle:1",
+          "ticks": 9
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 18
+    },
+    "hp": {
+      "frames": [
+        {
+          "sprite": "idle:1",
+          "ticks": 8
+        },
+        {
+          "sprite": "hp:2",
+          "ticks": 5
+        },
+        {
+          "sprite": "idle:1",
+          "ticks": 15
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 28
+    },
+    "hk": {
+      "frames": [
+        {
+          "sprite": "idle:1",
+          "ticks": 9
+        },
+        {
+          "sprite": "hk:2",
+          "ticks": 7
+        },
+        {
+          "sprite": "idle:1",
+          "ticks": 16
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 32
+    },
+    "guard": {
+      "frames": [
+        {
+          "sprite": "guard:1",
+          "ticks": 22
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 22
+    },
+    "c_lp": {
+      "frames": [
+        {
+          "sprite": "crouch:1",
+          "ticks": 3
+        },
+        {
+          "sprite": "c_lp:2",
+          "ticks": 4
+        },
+        {
+          "sprite": "crouch:1",
+          "ticks": 7
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 14
+    },
+    "c_lk": {
+      "frames": [
+        {
+          "sprite": "crouch:1",
+          "ticks": 4
+        },
+        {
+          "sprite": "c_lk:2",
+          "ticks": 6
+        },
+        {
+          "sprite": "crouch:1",
+          "ticks": 9
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 19
+    },
+    "c_hp": {
+      "frames": [
+        {
+          "sprite": "crouch:1",
+          "ticks": 7
+        },
+        {
+          "sprite": "c_hp:2",
+          "ticks": 6
+        },
+        {
+          "sprite": "crouch:1",
+          "ticks": 13
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 26
+    },
+    "c_hk": {
+      "frames": [
+        {
+          "sprite": "crouch:1",
+          "ticks": 9
+        },
+        {
+          "sprite": "c_hk:2",
+          "ticks": 8
+        },
+        {
+          "sprite": "crouch:1",
+          "ticks": 14
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 31
+    },
+    "walk": {
+      "frames": [
+        {
+          "sprite": "walk:1",
+          "ticks": 9
+        },
+        {
+          "sprite": "walk:2",
+          "ticks": 4
+        },
+        {
+          "sprite": "walk:3",
+          "ticks": 9
+        },
+        {
+          "sprite": "walk:4",
+          "ticks": 4
+        }
+      ],
+      "loop": true,
+      "count": 4,
+      "durationTicks": 26
+    },
+    "crouch": {
+      "frames": [
+        {
+          "sprite": "crouch:1",
+          "ticks": 21
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 21
+    },
+    "jump": {
+      "frames": [
+        {
+          "sprite": "jump:2",
+          "ticks": 20
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 20
+    },
+    "hit": {
+      "frames": [
+        {
+          "sprite": "hit:1",
+          "ticks": 14
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 14
+    },
+    "roll": {
+      "frames": [
+        {
+          "sprite": "roll:1",
+          "ticks": 20
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 20
+    },
+    "down": {
+      "frames": [
+        {
+          "sprite": "down:1",
+          "ticks": 43
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 43
+    },
+    "intro": {
+      "frames": [
+        {
+          "sprite": "intro:1",
+          "ticks": 27
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 27
+    },
+    "victory": {
+      "frames": [
+        {
+          "sprite": "victory:1",
+          "ticks": 75
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 75
+    },
+    "special": {
+      "frames": [
+        {
+          "sprite": "special:1",
+          "ticks": 9
+        },
+        {
+          "sprite": "special:2",
+          "ticks": 7
+        },
+        {
+          "sprite": "special:3",
+          "ticks": 21
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 37
+    }
+  },
+  "sources": {
+    "base.png": {
+      "file": "base.png",
+      "imageSize": [
+        1536,
+        1024
+      ],
+      "sha256": "cab39cdbb0e0b0a101c2219bf0156714b9e58b87585c1a79bc5c71157b431c02"
+    },
+    "crouch.png": {
+      "file": "crouch.png",
+      "imageSize": [
+        1254,
+        1254
+      ],
+      "sha256": "a234aa747f7395c258fe67bd343994ee3f22118c590e73b6dddb8df87a8623f5"
+    },
+    "movement.png": {
+      "file": "movement.png",
+      "imageSize": [
+        1254,
+        1254
+      ],
+      "sha256": "2596dc354ab72ec03f0d83ac4abc4358b1c811d836b683b69943f6a34b0a6519"
+    },
+    "special.png": {
+      "file": "special.png",
+      "imageSize": [
+        1536,
+        1024
+      ],
+      "sha256": "dc0e2ae56cbc5c085a6537a06b7027031fb9bb06ec5e4a36ef7898f40406fa97"
+    }
+  },
+  "failed": {},
+  "missing": []
+}

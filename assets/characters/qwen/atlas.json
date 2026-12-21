@@ -1,0 +1,2048 @@
+{
+  "id": "qwen",
+  "artMode": "independently illustrated animation cels",
+  "image": "atlas.png",
+  "canvas": [
+    2928,
+    3087
+  ],
+  "standHeight": 456,
+  "worldStandHeight": 282,
+  "sampleScale": 0.61842105,
+  "fps": 60,
+  "facing": "right",
+  "sprites": {
+    "idle:1": {
+      "rect": [
+        5,
+        5,
+        370,
+        462
+      ],
+      "origin": [
+        188,
+        457
+      ],
+      "localAlphaBounds": [
+        189,
+        121,
+        553,
+        577
+      ],
+      "sheet": "base",
+      "scale": 0.97228,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          375,
+          469
+        ],
+        "falloffRepair": 2176,
+        "sourceMargin": 15,
+        "removedPixelCount": 2011
+      }
+    },
+    "lp:2": {
+      "rect": [
+        380,
+        5,
+        462,
+        361
+      ],
+      "origin": [
+        87,
+        355
+      ],
+      "localAlphaBounds": [
+        290,
+        223,
+        746,
+        578
+      ],
+      "sheet": "base",
+      "scale": 0.97228,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 1,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          469,
+          365
+        ],
+        "falloffRepair": 2343,
+        "sourceMargin": 16,
+        "removedPixelCount": 2789
+      },
+      "anchors": {
+        "hit": [
+          456,
+          92
+        ]
+      }
+    },
+    "lk:2": {
+      "rect": [
+        847,
+        5,
+        459,
+        388
+      ],
+      "origin": [
+        163,
+        381
+      ],
+      "localAlphaBounds": [
+        214,
+        197,
+        667,
+        579
+      ],
+      "sheet": "base",
+      "scale": 0.97228,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 1,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          467,
+          393
+        ],
+        "falloffRepair": 2249,
+        "sourceMargin": 15,
+        "removedPixelCount": 2450
+      },
+      "anchors": {
+        "hit": [
+          454,
+          271
+        ]
+      }
+    },
+    "hp:2": {
+      "rect": [
+        1311,
+        5,
+        520,
+        365
+      ],
+      "origin": [
+        79,
+        360
+      ],
+      "localAlphaBounds": [
+        298,
+        218,
+        812,
+        577
+      ],
+      "sheet": "base",
+      "scale": 0.97228,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          529,
+          369
+        ],
+        "falloffRepair": 2845,
+        "sourceMargin": 16,
+        "removedPixelCount": 3705
+      },
+      "anchors": {
+        "hit": [
+          514,
+          94
+        ]
+      }
+    },
+    "hk:2": {
+      "rect": [
+        1836,
+        5,
+        469,
+        464
+      ],
+      "origin": [
+        214,
+        459
+      ],
+      "localAlphaBounds": [
+        163,
+        119,
+        626,
+        577
+      ],
+      "sheet": "base",
+      "scale": 0.97228,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        316,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          476,
+          472
+        ],
+        "falloffRepair": 1966,
+        "sourceMargin": 15,
+        "removedPixelCount": 2112
+      },
+      "anchors": {
+        "hit": [
+          464,
+          72
+        ]
+      }
+    },
+    "guard:1": {
+      "rect": [
+        2310,
+        5,
+        424,
+        410
+      ],
+      "origin": [
+        221,
+        405
+      ],
+      "localAlphaBounds": [
+        156,
+        173,
+        574,
+        577
+      ],
+      "sheet": "base",
+      "scale": 0.97228,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          430,
+          417
+        ],
+        "falloffRepair": 2421,
+        "sourceMargin": 15,
+        "removedPixelCount": 2293
+      }
+    },
+    "walk:1": {
+      "rect": [
+        5,
+        474,
+        346,
+        461
+      ],
+      "origin": [
+        159,
+        456
+      ],
+      "localAlphaBounds": [
+        191,
+        122,
+        531,
+        577
+      ],
+      "sheet": "movement",
+      "scale": 1.14573,
+      "registration": "stance-center",
+      "baselineErrorPixels": 1,
+      "footContact": [
+        374,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          298,
+          398
+        ],
+        "falloffRepair": 1915,
+        "sourceMargin": 4,
+        "removedPixelCount": 2165
+      },
+      "anchors": {
+        "plant": [
+          90.0,
+          455
+        ]
+      }
+    },
+    "walk:2": {
+      "rect": [
+        356,
+        474,
+        249,
+        462
+      ],
+      "origin": [
+        155,
+        457
+      ],
+      "localAlphaBounds": [
+        156,
+        121,
+        399,
+        577
+      ],
+      "sheet": "movement",
+      "scale": 1.14573,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 1,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          212,
+          399
+        ],
+        "falloffRepair": 1345,
+        "sourceMargin": 4,
+        "removedPixelCount": 1826
+      },
+      "anchors": {
+        "plant": [
+          163.0,
+          458
+        ]
+      }
+    },
+    "walk:3": {
+      "rect": [
+        610,
+        474,
+        309,
+        456
+      ],
+      "origin": [
+        156,
+        451
+      ],
+      "localAlphaBounds": [
+        216,
+        127,
+        519,
+        577
+      ],
+      "sheet": "movement",
+      "scale": 1.14573,
+      "registration": "stance-center",
+      "baselineErrorPixels": 1,
+      "footContact": [
+        374,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          266,
+          393
+        ],
+        "falloffRepair": 1815,
+        "sourceMargin": 8,
+        "removedPixelCount": 1576
+      },
+      "anchors": {
+        "plant": [
+          266.0,
+          452
+        ]
+      }
+    },
+    "walk:4": {
+      "rect": [
+        924,
+        474,
+        293,
+        461
+      ],
+      "origin": [
+        145,
+        456
+      ],
+      "localAlphaBounds": [
+        133,
+        122,
+        420,
+        577
+      ],
+      "sheet": "movement",
+      "scale": 1.14573,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          251,
+          397
+        ],
+        "falloffRepair": 1552,
+        "sourceMargin": 13,
+        "removedPixelCount": 1476
+      },
+      "anchors": {
+        "plant": [
+          183.0,
+          456
+        ]
+      }
+    },
+    "crouch:1": {
+      "rect": [
+        1222,
+        474,
+        314,
+        347
+      ],
+      "origin": [
+        67,
+        332
+      ],
+      "localAlphaBounds": [
+        310,
+        246,
+        618,
+        587
+      ],
+      "sheet": "movement",
+      "scale": 1.14573,
+      "registration": "stance-center",
+      "baselineErrorPixels": 10,
+      "footContact": [
+        374,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          269,
+          299
+        ],
+        "falloffRepair": 1401,
+        "sourceMargin": 13,
+        "removedPixelCount": 1407
+      }
+    },
+    "jump:2": {
+      "rect": [
+        1541,
+        474,
+        299,
+        401
+      ],
+      "origin": [
+        151,
+        397
+      ],
+      "localAlphaBounds": [
+        226,
+        181,
+        519,
+        576
+      ],
+      "sheet": "movement",
+      "scale": 1.14573,
+      "registration": "body-axis",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        374,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          256,
+          345
+        ],
+        "falloffRepair": 1779,
+        "sourceMargin": 13,
+        "removedPixelCount": 2282
+      }
+    },
+    "hit:1": {
+      "rect": [
+        1845,
+        474,
+        371,
+        440
+      ],
+      "origin": [
+        210,
+        435
+      ],
+      "localAlphaBounds": [
+        167,
+        143,
+        532,
+        577
+      ],
+      "sheet": "movement",
+      "scale": 1.14573,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          320,
+          380
+        ],
+        "falloffRepair": 2108,
+        "sourceMargin": 13,
+        "removedPixelCount": 2309
+      }
+    },
+    "roll:1": {
+      "rect": [
+        2221,
+        474,
+        357,
+        316
+      ],
+      "origin": [
+        95,
+        306
+      ],
+      "localAlphaBounds": [
+        282,
+        272,
+        633,
+        582
+      ],
+      "sheet": "movement",
+      "scale": 1.14573,
+      "registration": "stance-center",
+      "baselineErrorPixels": 4,
+      "footContact": [
+        374,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          306,
+          271
+        ],
+        "falloffRepair": 1597,
+        "sourceMargin": 13,
+        "removedPixelCount": 1645
+      }
+    },
+    "down:1": {
+      "rect": [
+        5,
+        941,
+        511,
+        196
+      ],
+      "origin": [
+        255,
+        191
+      ],
+      "localAlphaBounds": [
+        122,
+        387,
+        627,
+        577
+      ],
+      "sheet": "movement",
+      "scale": 1.14573,
+      "registration": "body-axis",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        374,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          441,
+          166
+        ],
+        "falloffRepair": 1210,
+        "sourceMargin": 8,
+        "removedPixelCount": 766
+      }
+    },
+    "victory:1": {
+      "rect": [
+        521,
+        941,
+        291,
+        459
+      ],
+      "origin": [
+        181,
+        454
+      ],
+      "localAlphaBounds": [
+        196,
+        124,
+        481,
+        577
+      ],
+      "sheet": "special",
+      "scale": 1.16624,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 1,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          245,
+          391
+        ],
+        "falloffRepair": 1497,
+        "sourceMargin": 4,
+        "removedPixelCount": 1949
+      }
+    },
+    "special:1": {
+      "rect": [
+        817,
+        941,
+        322,
+        461
+      ],
+      "origin": [
+        164,
+        456
+      ],
+      "localAlphaBounds": [
+        213,
+        122,
+        529,
+        577
+      ],
+      "sheet": "special",
+      "scale": 1.16624,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        316,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          272,
+          390
+        ],
+        "falloffRepair": 1358,
+        "sourceMargin": 4,
+        "removedPixelCount": 1461
+      }
+    },
+    "special:2": {
+      "rect": [
+        1144,
+        941,
+        448,
+        442
+      ],
+      "origin": [
+        89,
+        436
+      ],
+      "localAlphaBounds": [
+        288,
+        142,
+        730,
+        578
+      ],
+      "sheet": "special",
+      "scale": 1.16624,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 1,
+      "footContact": [
+        316,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          380,
+          375
+        ],
+        "falloffRepair": 2125,
+        "sourceMargin": 4,
+        "removedPixelCount": 2495
+      }
+    },
+    "special:3": {
+      "rect": [
+        1597,
+        941,
+        331,
+        464
+      ],
+      "origin": [
+        169,
+        458
+      ],
+      "localAlphaBounds": [
+        208,
+        120,
+        533,
+        578
+      ],
+      "sheet": "special",
+      "scale": 1.16624,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          279,
+          393
+        ],
+        "falloffRepair": 1776,
+        "sourceMargin": 13,
+        "removedPixelCount": 2126
+      }
+    },
+    "lp:1": {
+      "rect": [
+        1933,
+        941,
+        328,
+        463
+      ],
+      "origin": [
+        117,
+        457
+      ],
+      "localAlphaBounds": [
+        260,
+        121,
+        582,
+        578
+      ],
+      "sheet": "special",
+      "scale": 1.16624,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        316,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          276,
+          392
+        ],
+        "falloffRepair": 1617,
+        "sourceMargin": 13,
+        "removedPixelCount": 1751
+      }
+    },
+    "lp:3": {
+      "rect": [
+        2266,
+        941,
+        319,
+        468
+      ],
+      "origin": [
+        114,
+        462
+      ],
+      "localAlphaBounds": [
+        263,
+        116,
+        576,
+        578
+      ],
+      "sheet": "special",
+      "scale": 1.16624,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          269,
+          397
+        ],
+        "falloffRepair": 1787,
+        "sourceMargin": 13,
+        "removedPixelCount": 1783
+      }
+    },
+    "lk:1": {
+      "rect": [
+        2590,
+        941,
+        319,
+        467
+      ],
+      "origin": [
+        216,
+        462
+      ],
+      "localAlphaBounds": [
+        161,
+        116,
+        474,
+        577
+      ],
+      "sheet": "special",
+      "scale": 1.16624,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          269,
+          395
+        ],
+        "falloffRepair": 1337,
+        "sourceMargin": 13,
+        "removedPixelCount": 1657
+      }
+    },
+    "hk:1": {
+      "rect": [
+        5,
+        1414,
+        359,
+        474
+      ],
+      "origin": [
+        252,
+        469
+      ],
+      "localAlphaBounds": [
+        125,
+        109,
+        478,
+        577
+      ],
+      "sheet": "special",
+      "scale": 1.16624,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          304,
+          401
+        ],
+        "falloffRepair": 1557,
+        "sourceMargin": 11,
+        "removedPixelCount": 1783
+      }
+    },
+    "hit:2": {
+      "rect": [
+        369,
+        1414,
+        300,
+        448
+      ],
+      "origin": [
+        136,
+        443
+      ],
+      "localAlphaBounds": [
+        241,
+        135,
+        535,
+        577
+      ],
+      "sheet": "special",
+      "scale": 1.16624,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          254,
+          379
+        ],
+        "falloffRepair": 1457,
+        "sourceMargin": 12,
+        "removedPixelCount": 1496
+      }
+    },
+    "idle:2": {
+      "rect": [
+        674,
+        1414,
+        359,
+        461
+      ],
+      "origin": [
+        183,
+        456
+      ],
+      "localAlphaBounds": [
+        194,
+        122,
+        547,
+        577
+      ],
+      "sheet": "air",
+      "scale": 1.19372,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          296,
+          382
+        ],
+        "falloffRepair": 1695,
+        "sourceMargin": 11,
+        "removedPixelCount": 1849
+      }
+    },
+    "idle:3": {
+      "rect": [
+        1038,
+        1414,
+        344,
+        459
+      ],
+      "origin": [
+        170,
+        453
+      ],
+      "localAlphaBounds": [
+        207,
+        125,
+        545,
+        578
+      ],
+      "sheet": "air",
+      "scale": 1.19372,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 1,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          283,
+          380
+        ],
+        "falloffRepair": 1689,
+        "sourceMargin": 13,
+        "removedPixelCount": 1789
+      }
+    },
+    "hop:1": {
+      "rect": [
+        1387,
+        1414,
+        387,
+        464
+      ],
+      "origin": [
+        195,
+        459
+      ],
+      "localAlphaBounds": [
+        182,
+        119,
+        563,
+        577
+      ],
+      "sheet": "air",
+      "scale": 1.19372,
+      "registration": "body-axis",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        374,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          319,
+          385
+        ],
+        "falloffRepair": 1738,
+        "sourceMargin": 8,
+        "removedPixelCount": 1925
+      }
+    },
+    "hop:2": {
+      "rect": [
+        1779,
+        1414,
+        375,
+        453
+      ],
+      "origin": [
+        187,
+        447
+      ],
+      "localAlphaBounds": [
+        190,
+        131,
+        559,
+        578
+      ],
+      "sheet": "air",
+      "scale": 1.19372,
+      "registration": "body-axis",
+      "baselineErrorPixels": 1,
+      "footContact": [
+        374,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          309,
+          377
+        ],
+        "falloffRepair": 1684,
+        "sourceMargin": 13,
+        "removedPixelCount": 1962
+      }
+    },
+    "jump:3": {
+      "rect": [
+        2159,
+        1414,
+        376,
+        442
+      ],
+      "origin": [
+        188,
+        436
+      ],
+      "localAlphaBounds": [
+        189,
+        142,
+        559,
+        578
+      ],
+      "sheet": "air",
+      "scale": 1.19372,
+      "registration": "body-axis",
+      "baselineErrorPixels": 1,
+      "footContact": [
+        374,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          311,
+          366
+        ],
+        "falloffRepair": 1913,
+        "sourceMargin": 13,
+        "removedPixelCount": 2100
+      }
+    },
+    "land:1": {
+      "rect": [
+        2540,
+        1414,
+        383,
+        423
+      ],
+      "origin": [
+        150,
+        417
+      ],
+      "localAlphaBounds": [
+        227,
+        161,
+        604,
+        578
+      ],
+      "sheet": "air",
+      "scale": 1.19372,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 1,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          316,
+          350
+        ],
+        "falloffRepair": 1502,
+        "sourceMargin": 13,
+        "removedPixelCount": 1762
+      }
+    },
+    "lk:3": {
+      "rect": [
+        5,
+        1893,
+        344,
+        480
+      ],
+      "origin": [
+        253,
+        475
+      ],
+      "localAlphaBounds": [
+        124,
+        103,
+        462,
+        577
+      ],
+      "sheet": "air",
+      "scale": 1.19372,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          283,
+          400
+        ],
+        "falloffRepair": 1629,
+        "sourceMargin": 13,
+        "removedPixelCount": 1738
+      }
+    },
+    "hk:3": {
+      "rect": [
+        354,
+        1893,
+        355,
+        478
+      ],
+      "origin": [
+        220,
+        473
+      ],
+      "localAlphaBounds": [
+        157,
+        105,
+        506,
+        577
+      ],
+      "sheet": "air",
+      "scale": 1.19372,
+      "registration": "rear-sole",
+      "baselineErrorPixels": 0,
+      "footContact": [
+        317,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          292,
+          396
+        ],
+        "falloffRepair": 1787,
+        "sourceMargin": 13,
+        "removedPixelCount": 1724
+      }
+    },
+    "roll:2": {
+      "rect": [
+        714,
+        1893,
+        418,
+        343
+      ],
+      "origin": [
+        168,
+        327
+      ],
+      "localAlphaBounds": [
+        209,
+        251,
+        621,
+        588
+      ],
+      "sheet": "air",
+      "scale": 1.19372,
+      "registration": "stance-center",
+      "baselineErrorPixels": 10,
+      "footContact": [
+        374,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          345,
+          282
+        ],
+        "falloffRepair": 1488,
+        "sourceMargin": 13,
+        "removedPixelCount": 1756
+      }
+    },
+    "c_lp:1": {
+      "origin": [
+        71,
+        338
+      ],
+      "localAlphaBounds": [
+        306,
+        240,
+        634,
+        588
+      ],
+      "sheet": "crouch-punch",
+      "scale": 0.834975,
+      "registration": "rear-sole",
+      "footContact": [
+        327,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          393,
+          419
+        ],
+        "falloffRepair": 1310,
+        "sourceMargin": 13,
+        "removedPixelCount": 959
+      },
+      "rect": [
+        1137,
+        1893,
+        334,
+        354
+      ]
+    },
+    "c_lp:2": {
+      "origin": [
+        75,
+        326
+      ],
+      "localAlphaBounds": [
+        302,
+        252,
+        740,
+        589
+      ],
+      "sheet": "crouch-punch",
+      "scale": 0.834975,
+      "registration": "rear-sole",
+      "footContact": [
+        326,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          525,
+          404
+        ],
+        "falloffRepair": 1514,
+        "sourceMargin": 13,
+        "removedPixelCount": 1115
+      },
+      "anchors": {
+        "hit": [
+          439,
+          123
+        ]
+      },
+      "worldImpactOffset": [
+        223.51,
+        124.65
+      ],
+      "rect": [
+        1476,
+        1893,
+        444,
+        343
+      ]
+    },
+    "c_lp:3": {
+      "origin": [
+        71,
+        338
+      ],
+      "localAlphaBounds": [
+        306,
+        240,
+        628,
+        587
+      ],
+      "sheet": "crouch-punch",
+      "scale": 0.834975,
+      "registration": "rear-sole",
+      "footContact": [
+        327,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          386,
+          417
+        ],
+        "falloffRepair": 1336,
+        "sourceMargin": 13,
+        "removedPixelCount": 1281
+      },
+      "rect": [
+        1925,
+        1893,
+        328,
+        353
+      ]
+    },
+    "c_hp:1": {
+      "origin": [
+        77,
+        309
+      ],
+      "localAlphaBounds": [
+        300,
+        269,
+        652,
+        593
+      ],
+      "sheet": "crouch-punch",
+      "scale": 0.834975,
+      "registration": "rear-sole",
+      "footContact": [
+        326,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          421,
+          388
+        ],
+        "falloffRepair": 1144,
+        "sourceMargin": 14,
+        "removedPixelCount": 1602
+      },
+      "rect": [
+        2258,
+        1893,
+        358,
+        330
+      ]
+    },
+    "c_hp:2": {
+      "origin": [
+        109,
+        348
+      ],
+      "localAlphaBounds": [
+        268,
+        230,
+        735,
+        587
+      ],
+      "sheet": "crouch-punch",
+      "scale": 0.834975,
+      "registration": "rear-sole",
+      "footContact": [
+        327,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          560,
+          427
+        ],
+        "falloffRepair": 1500,
+        "sourceMargin": 13,
+        "removedPixelCount": 1495
+      },
+      "anchors": {
+        "hit": [
+          468,
+          69
+        ]
+      },
+      "worldImpactOffset": [
+        220.44,
+        171.32
+      ],
+      "rect": [
+        5,
+        2378,
+        473,
+        363
+      ]
+    },
+    "c_hp:3": {
+      "origin": [
+        84,
+        320
+      ],
+      "localAlphaBounds": [
+        293,
+        258,
+        649,
+        592
+      ],
+      "sheet": "crouch-punch",
+      "scale": 0.834975,
+      "registration": "rear-sole",
+      "footContact": [
+        326,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          428,
+          401
+        ],
+        "falloffRepair": 1347,
+        "sourceMargin": 13,
+        "removedPixelCount": 1349
+      },
+      "rect": [
+        483,
+        2378,
+        362,
+        340
+      ]
+    },
+    "c_lk:1": {
+      "origin": [
+        69,
+        363
+      ],
+      "localAlphaBounds": [
+        308,
+        215,
+        642,
+        595
+      ],
+      "sheet": "crouch-kick",
+      "scale": 0.942976,
+      "registration": "rear-sole",
+      "footContact": [
+        327,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          354,
+          403
+        ],
+        "falloffRepair": 1179,
+        "sourceMargin": 14,
+        "removedPixelCount": 1003
+      },
+      "rect": [
+        850,
+        2378,
+        340,
+        386
+      ]
+    },
+    "c_lk:2": {
+      "origin": [
+        73,
+        361
+      ],
+      "localAlphaBounds": [
+        304,
+        217,
+        723,
+        591
+      ],
+      "sheet": "crouch-kick",
+      "scale": 0.942976,
+      "registration": "rear-sole",
+      "footContact": [
+        326,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          444,
+          397
+        ],
+        "falloffRepair": 1564,
+        "sourceMargin": 14,
+        "removedPixelCount": 1255
+      },
+      "anchors": {
+        "hit": [
+          420,
+          312
+        ]
+      },
+      "worldImpactOffset": [
+        213.07,
+        30.09
+      ],
+      "rect": [
+        1195,
+        2378,
+        425,
+        380
+      ]
+    },
+    "c_lk:3": {
+      "origin": [
+        71,
+        360
+      ],
+      "localAlphaBounds": [
+        306,
+        218,
+        639,
+        591
+      ],
+      "sheet": "crouch-kick",
+      "scale": 0.942976,
+      "registration": "rear-sole",
+      "footContact": [
+        327,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          353,
+          396
+        ],
+        "falloffRepair": 1154,
+        "sourceMargin": 14,
+        "removedPixelCount": 1022
+      },
+      "rect": [
+        1625,
+        2378,
+        339,
+        379
+      ]
+    },
+    "c_hk:1": {
+      "origin": [
+        67,
+        298
+      ],
+      "localAlphaBounds": [
+        310,
+        280,
+        665,
+        588
+      ],
+      "sheet": "crouch-kick",
+      "scale": 0.942976,
+      "registration": "rear-sole",
+      "footContact": [
+        326,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          377,
+          328
+        ],
+        "falloffRepair": 1175,
+        "sourceMargin": 13,
+        "removedPixelCount": 979
+      },
+      "rect": [
+        1969,
+        2378,
+        361,
+        314
+      ]
+    },
+    "c_hk:2": {
+      "origin": [
+        91,
+        301
+      ],
+      "localAlphaBounds": [
+        196,
+        277,
+        743,
+        578
+      ],
+      "sheet": "crouch-kick",
+      "scale": 0.942976,
+      "registration": "reviewed rear-foot lock",
+      "footContact": [
+        406,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          580,
+          319
+        ],
+        "falloffRepair": 1747,
+        "sourceMargin": 13,
+        "removedPixelCount": 1320
+      },
+      "anchors": {
+        "hit": [
+          548,
+          267
+        ]
+      },
+      "worldImpactOffset": [
+        280.61,
+        20.88
+      ],
+      "rect": [
+        2335,
+        2378,
+        553,
+        307
+      ]
+    },
+    "c_hk:3": {
+      "origin": [
+        108,
+        300
+      ],
+      "localAlphaBounds": [
+        310,
+        278,
+        657,
+        585
+      ],
+      "sheet": "crouch-kick",
+      "scale": 0.942976,
+      "registration": "reviewed rear-foot lock",
+      "footContact": [
+        406,
+        575
+      ],
+      "qc": {
+        "originalVisible": [
+          368,
+          327
+        ],
+        "falloffRepair": 927,
+        "sourceMargin": 13,
+        "removedPixelCount": 912
+      },
+      "rect": [
+        5,
+        2769,
+        353,
+        313
+      ]
+    }
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        {
+          "sprite": "idle:1",
+          "ticks": 25
+        },
+        {
+          "sprite": "idle:2",
+          "ticks": 20
+        },
+        {
+          "sprite": "idle:3",
+          "ticks": 27
+        }
+      ],
+      "loop": true,
+      "count": 3,
+      "durationTicks": 72
+    },
+    "lp": {
+      "frames": [
+        {
+          "sprite": "lp:1",
+          "ticks": 3
+        },
+        {
+          "sprite": "lp:2",
+          "ticks": 3
+        },
+        {
+          "sprite": "lp:3",
+          "ticks": 9
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 15
+    },
+    "lk": {
+      "frames": [
+        {
+          "sprite": "lk:1",
+          "ticks": 3
+        },
+        {
+          "sprite": "lk:2",
+          "ticks": 4
+        },
+        {
+          "sprite": "lk:3",
+          "ticks": 11
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 18
+    },
+    "hp": {
+      "frames": [
+        {
+          "sprite": "hp:2",
+          "ticks": 24
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 24
+    },
+    "hk": {
+      "frames": [
+        {
+          "sprite": "hk:1",
+          "ticks": 3
+        },
+        {
+          "sprite": "hk:2",
+          "ticks": 4
+        },
+        {
+          "sprite": "hk:3",
+          "ticks": 20
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 27
+    },
+    "guard": {
+      "frames": [
+        {
+          "sprite": "guard:1",
+          "ticks": 22
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 22
+    },
+    "walk": {
+      "frames": [
+        {
+          "sprite": "walk:1",
+          "ticks": 9
+        },
+        {
+          "sprite": "walk:2",
+          "ticks": 4
+        },
+        {
+          "sprite": "walk:3",
+          "ticks": 9
+        },
+        {
+          "sprite": "walk:4",
+          "ticks": 4
+        }
+      ],
+      "loop": true,
+      "count": 4,
+      "durationTicks": 26
+    },
+    "crouch": {
+      "frames": [
+        {
+          "sprite": "crouch:1",
+          "ticks": 20
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 20
+    },
+    "jump": {
+      "frames": [
+        {
+          "sprite": "jump:2",
+          "ticks": 13
+        },
+        {
+          "sprite": "jump:3",
+          "ticks": 10
+        }
+      ],
+      "loop": false,
+      "count": 2,
+      "durationTicks": 23
+    },
+    "hit": {
+      "frames": [
+        {
+          "sprite": "hit:1",
+          "ticks": 7
+        },
+        {
+          "sprite": "hit:2",
+          "ticks": 10
+        }
+      ],
+      "loop": false,
+      "count": 2,
+      "durationTicks": 17
+    },
+    "roll": {
+      "frames": [
+        {
+          "sprite": "roll:1",
+          "ticks": 8
+        },
+        {
+          "sprite": "roll:2",
+          "ticks": 10
+        }
+      ],
+      "loop": false,
+      "count": 2,
+      "durationTicks": 18
+    },
+    "down": {
+      "frames": [
+        {
+          "sprite": "down:1",
+          "ticks": 33
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 33
+    },
+    "victory": {
+      "frames": [
+        {
+          "sprite": "victory:1",
+          "ticks": 100
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 100
+    },
+    "special": {
+      "frames": [
+        {
+          "sprite": "special:1",
+          "ticks": 3
+        },
+        {
+          "sprite": "special:2",
+          "ticks": 8
+        },
+        {
+          "sprite": "special:3",
+          "ticks": 16
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 27
+    },
+    "hop": {
+      "frames": [
+        {
+          "sprite": "hop:1",
+          "ticks": 7
+        },
+        {
+          "sprite": "hop:2",
+          "ticks": 8
+        }
+      ],
+      "loop": false,
+      "count": 2,
+      "durationTicks": 15
+    },
+    "land": {
+      "frames": [
+        {
+          "sprite": "land:1",
+          "ticks": 25
+        }
+      ],
+      "loop": false,
+      "count": 1,
+      "durationTicks": 25
+    },
+    "c_lp": {
+      "frames": [
+        {
+          "sprite": "c_lp:1",
+          "ticks": 3
+        },
+        {
+          "sprite": "c_lp:2",
+          "ticks": 3
+        },
+        {
+          "sprite": "c_lp:3",
+          "ticks": 10
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 16
+    },
+    "c_lk": {
+      "frames": [
+        {
+          "sprite": "c_lk:1",
+          "ticks": 3
+        },
+        {
+          "sprite": "c_lk:2",
+          "ticks": 3
+        },
+        {
+          "sprite": "c_lk:3",
+          "ticks": 11
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 17
+    },
+    "c_hp": {
+      "frames": [
+        {
+          "sprite": "c_hp:1",
+          "ticks": 3
+        },
+        {
+          "sprite": "c_hp:2",
+          "ticks": 4
+        },
+        {
+          "sprite": "c_hp:3",
+          "ticks": 17
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 24
+    },
+    "c_hk": {
+      "frames": [
+        {
+          "sprite": "c_hk:1",
+          "ticks": 3
+        },
+        {
+          "sprite": "c_hk:2",
+          "ticks": 4
+        },
+        {
+          "sprite": "c_hk:3",
+          "ticks": 22
+        }
+      ],
+      "loop": false,
+      "count": 3,
+      "durationTicks": 29
+    }
+  },
+  "missing": [],
+  "failed": {},
+  "sources": {
+    "base": {
+      "image": "qwen-base.png",
+      "sha256": "800ead31577e5873d9f24817f62ebf860617cc8afd2d6316c5f835790f30bc82",
+      "dimensions": [
+        1536,
+        1024
+      ]
+    },
+    "movement": {
+      "image": "qwen-movement.png",
+      "sha256": "aca3127f08ee02ba6ad72c152150773fe76b4d45b0fdcb94a5849bbf2fec40bf",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    "special": {
+      "image": "qwen-special.png",
+      "sha256": "9653c47afe162949daf16061e79c43eab3e06858ecee0f416d51c358be6504db",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    "air": {
+      "image": "qwen-air.png",
+      "sha256": "19727ebfbea9b17934cfc119a66561793e7fbe1df9a82b0c97a3c7e2820ad22b",
+      "dimensions": [
+        1221,
+        1289
+      ]
+    },
+    "crouch-punch": {
+      "image": "qwen-crouch-punch.png",
+      "sha256": "cb1f428109f47259d33af6ca618fba2c5976ccf5d594b9a5e6c057fa4379789c",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "crouch-kick": {
+      "image": "qwen-crouch-kick.png",
+      "sha256": "752dfc87bf197522631dbf0cb3d44c9e01dfe761cef7609b672227f5cbb09a03",
+      "size": [
+        1536,
+        1024
+      ]
+    }
+  },
+  "version": "v2-low-attacks",
+  "crouchCompleteness": {
+    "c_lp": 3,
+    "c_lk": 3,
+    "c_hp": 3,
+    "c_hk": 3
+  }
+}

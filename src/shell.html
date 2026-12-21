@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="夜灯对决，独立离线 2D 街机格斗">
+<title>夜灯对决 V2.2.1 · AI 娘 2D 格斗</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23F0BE86' d='M8 0 16 8 8 16 0 8z'/%3E%3Ccircle cx='8' cy='8' r='3' fill='%23252D50'/%3E%3C/svg%3E">
+<!--STYLE-->
+</head>
+<body>
+<main class="machine" id="machine">
+ <section class="frame" id="frame" data-view="select" aria-label="夜灯对决游戏画面">
+   <canvas id="screen" width="1280" height="720" tabindex="0" aria-label="街机 2D 格斗，按 M 查看操作"></canvas>
+   <div class="topShade" aria-hidden="true"></div>
+   <div class="selection-ui" id="menu">
+     <header class="head">
+       <div class="title-group"><p class="eyebrow"><b></b> 街机格斗 · 一对一 · V2.2.1</p><h1>夜灯对决</h1><p class="roman">LANTERN BOUT</p></div>
+       <div class="terminal"><span>终点站晚班</span><i></i><small>THE LAST PLATFORM</small></div>
+     </header>
+     <div class="identity p-left"><span class="role">1P</span><b id="left-name">Claude</b><small id="left-trait">琥珀策士 · 控场</small></div>
+     <div class="identity p-right"><span class="role" id="right-role">CPU</span><b id="right-name">千问 Qwen</b><small id="right-trait">织云舞者 · 突进</small></div>
+     <div class="pick-tuner">
+       <div class="roster-line">
+         <div class="roster-side" role="group" aria-label="为哪一方选角色">
+           <button type="button" class="textbutton" data-slot="left" aria-pressed="true">1P</button><button type="button" class="textbutton" data-slot="right" id="pick-right" aria-pressed="false">CPU</button>
+         </div>
+         <div id="roster" class="roster" role="group" aria-label="可选角色阵容"></div>
+       </div>
+       <div class="settings-row">
+        <div class="settings-left">
+         <div class="seg" role="group" aria-label="匹配模式">
+          <button type="button" data-mode="cpu" aria-pressed="true">对电脑</button>
+          <button type="button" data-mode="local" aria-pressed="false">本地双人</button>
+          <button type="button" data-mode="practice" aria-pressed="false">练习</button>
+         </div>
+         <button id="swap" class="minor" type="button">交换角色</button>
+         <label id="difficulty-wrap" class="diff"><span>难度</span><select id="difficulty" aria-label="电脑难度"><option value="easy">入门</option><option value="normal" selected>标准</option><option value="hard">挑战</option></select></label>
+        </div>
+        <button id="start" class="gold" type="button" disabled>正在装入立绘</button>
+       </div>
+       <div class="setup-notes">
+         <span>夜灯终点站 <i></i> 后拉防、走近打 · M 看角色连招</span>
+         <div><button class="textbutton" id="audio" type="button" aria-pressed="false">声音开</button><button class="textbutton" id="help-open" type="button">操作 <kbd>M</kbd></button></div>
+       </div>
+     </div>
+   </div>
+   <section class="hud" id="hud" aria-label="双方状态" hidden>
+    <article class="player player0" aria-label="1P">
+      <div class="nameline"><span><b id="p1-name"></b><em>1P</em></span><div class="round-pips" id="p1-pips"><i></i><i></i></div></div>
+      <div class="life"><div class="trail"></div><div class="hp"></div></div>
+      <div class="power"><div class="stock"><span></span><span></span><span></span></div><label>气力 <b id="p1-stock">0.00</b> 格</label><small class="super-status">未满 1 格</small></div>
+    </article>
+    <div class="timer"><small id="round">ROUND 01</small><b id="clock">60</b><span></span></div>
+    <article class="player player1" aria-label="2P / CPU">
+      <div class="nameline"><span><b id="p2-name"></b><em id="p2-role">CPU</em></span><div class="round-pips" id="p2-pips"><i></i><i></i></div></div>
+      <div class="life"><div class="trail"></div><div class="hp"></div></div>
+      <div class="power"><div class="stock"><span></span><span></span><span></span></div><label>气力 <b id="p2-stock">0.00</b> 格</label><small class="super-status">未满 1 格</small></div>
+    </article>
+   </section>
+   <div id="announcement" class="callout" aria-live="polite" hidden><small></small><strong></strong><i></i></div>
+   <div id="super-announcer" class="sr-extra" aria-live="polite"></div>
+   <div id="beat" class="beat" role="status" hidden><strong></strong><small></small></div>
+   <section class="drill-readout" id="drill-readout" hidden aria-label="实际判定与帧数">
+     <div id="drill-window"></div><div id="drill-last"></div>
+     <div>橙框：命中区／弹体 · 蓝框：身体 · 虚线：招式参考距离</div>
+   </section>
+   <p class="on-ramp" id="on-ramp" hidden>近身点按 J → J → J；按住 W 越过气功；亮起后按 Q 超必。</p>
+   <div class="match-buttons" id="match-buttons" hidden>
+    <small class="keyline">AD 进退 <i>·</i> W 跳 <i>·</i> J 轻拳 <i>·</i> L 必杀 <i>·</i> Q 超必</small>
+    <div><button type="button" id="dummy" class="textbutton" hidden>陪练 · 站定</button><button type="button" id="drill-range" class="textbutton" hidden>复位 F3</button><button type="button" id="drill-meter" class="textbutton" hidden>补气 T</button><button type="button" id="drill-box" class="textbutton" hidden aria-pressed="false">判定 F2</button><button type="button" id="match-help" class="textbutton">操作</button><button type="button" id="pause" class="textbutton">暂停 <kbd>Esc</kbd></button></div>
+   </div>
+   <div id="loading" class="loadstatus" role="alert" hidden></div>
+   <div class="dev" id="dev" hidden>内部控制诊断 · 无成品美术</div>
+ </section>
+ <section id="touch" class="touch" aria-label="触屏操作，仅 1P" hidden>
+   <div class="arrows">
+     <button type="button" data-key="held:KeyW" aria-label="跳">↑</button>
+     <button type="button" data-key="held:KeyA" aria-label="左">←</button>
+     <button type="button" data-key="held:KeyS" aria-label="蹲">↓</button>
+     <button type="button" data-key="held:KeyD" aria-label="右">→</button>
+   </div>
+   <div class="moves">
+     <button type="button" data-key="held:KeyJ">轻拳</button><button type="button" data-key="held:KeyK">轻脚</button>
+     <button type="button" data-key="held:KeyU">重拳</button><button type="button" data-key="held:KeyI">重脚</button>
+     <button type="button" data-key="held:KeyE">翻滚</button><button type="button" data-key="held:KeyL">必杀</button><button type="button" id="touch-super" data-key="held:KeyQ" aria-label="超必杀，至少一格气">超必</button>
+   </div>
+ </section>
+</main>
+<dialog id="help">
+ <h2>操作表</h2>
+ <p class="intro">站稳、在正确距离出手。换边后，防御方向也会反过来。</p>
+ <div class="directions">
+  <section><h3>1P</h3>
+    <dl><dt>走／蹲／跳</dt><dd><kbd>A</kbd> <kbd>D</kbd> 进退；<kbd>S</kbd> 蹲，轻点 <kbd>W</kbd> 短跳、按住完整跳。连点前方向冲刺。</dd>
+    <dt>四键</dt><dd><kbd>J</kbd> 轻拳 <kbd>K</kbd> 轻脚 <kbd>U</kbd> 重拳 <kbd>I</kbd> 重脚；近身分开按 J 三次，前一段命中才能派生；第三下命中后再点 J，接下一套第 1 下；两套之间对手可行动。</dd>
+    <dt>翻滚</dt><dd><kbd>J</kbd> + <kbd>K</kbd> 或 <kbd>E</kbd>。加后方向反滚，结束时会露出破绽。</dd>
+    <dt>必杀</dt><dd>↓↘→ + 拳，或 <kbd>L</kbd>；超必杀 <kbd>Q</kbd>，要 1 格气。练习 <kbd>T</kbd> 补到 2 格；站稳即可释放。</dd>
+    <dt>蹲四键</dt><dd>按住 S 再按 J/K/U/I。轻蹲腿、扫腿要蹲防；蹲拳不是下段。抬高的站拳可能越过蹲姿。</dd>
+    <dt>派生</dt><dd>重拳＋重脚震退。真连击必须在对手还硬直时连续打中。练习 F2 看碰撞，F3 复位；选 Claude 或 DeepSeek 做对手，可把陪练切成「气功」。近距来不及起跳，可后拉防或翻滚。</dd></dl>
+  </section>
+  <section><h3>2P 键盘</h3>
+    <dl><dt>移动</dt><dd>方向键；连点前冲，轻点或按住上方向跳。</dd>
+    <dt>四键</dt><dd><kbd>F</kbd> <kbd>G</kbd> <kbd>V</kbd> <kbd>B</kbd>；也可用数字键盘 1 / 2 / 4 / 5。近身 F → F → F 连打。</dd>
+    <dt>捷径</dt><dd><kbd>H</kbd> 翻滚，<kbd>O</kbd> 必杀，<kbd>P</kbd> 超必杀。</dd>
+    <dt>局数</dt><dd>两局胜出，单局计时 60 秒。</dd></dl>
+  </section>
+ </div>
+ <section class="recipes" id="recipes" aria-label="本角色可用连招"></section>
+ <div class="dialog-actions"><button class="gold" id="help-close" type="button">返回 <kbd>Esc</kbd></button></div>
+</dialog>
+<dialog id="pause-dialog">
+ <p class="eyebrow"><b></b> 夜班中场</p><h2 id="pause-title">对局暂停</h2><p id="pause-sub" class="intro"></p>
+ <div class="dialog-actions"><button type="button" class="gold" id="resume">继续</button><button type="button" id="rematch">重赛</button><button type="button" id="back">返回选角</button></div>
+</dialog>
+<noscript>需要用支持 JavaScript 的浏览器打开离线文件。</noscript>
+<!--ASSETS-->
+<!--FRAMES-->
+<!--ROSTER-->
+<!--RULES-->
+<!--SUPERFX-->
+<!--PAINTER-->
+<!--APP-->
+</body>
+</html>

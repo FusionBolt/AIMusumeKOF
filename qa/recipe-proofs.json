@@ -1,0 +1,514 @@
+{
+  "deepseek": [
+    {
+      "art": false,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 131,
+      "endMeter": 32
+    },
+    {
+      "art": false,
+      "combo": [
+        "hk",
+        "special"
+      ],
+      "count": 2,
+      "damage": 177,
+      "endMeter": 31
+    },
+    {
+      "art": false,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 297,
+      "endMeter": 13
+    },
+    {
+      "art": true,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 131,
+      "endMeter": 32
+    },
+    {
+      "art": true,
+      "combo": [
+        "hk",
+        "special"
+      ],
+      "count": 2,
+      "damage": 177,
+      "endMeter": 31
+    },
+    {
+      "art": true,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 297,
+      "endMeter": 13
+    }
+  ],
+  "claude": [
+    {
+      "art": false,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 132,
+      "endMeter": 32
+    },
+    {
+      "art": false,
+      "combo": [
+        "hp",
+        "special"
+      ],
+      "count": 2,
+      "damage": 164,
+      "endMeter": 30
+    },
+    {
+      "art": false,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 304,
+      "endMeter": 13
+    },
+    {
+      "art": true,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 132,
+      "endMeter": 32
+    },
+    {
+      "art": true,
+      "combo": [
+        "hp",
+        "special"
+      ],
+      "count": 2,
+      "damage": 164,
+      "endMeter": 30
+    },
+    {
+      "art": true,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 304,
+      "endMeter": 13
+    }
+  ],
+  "grok": [
+    {
+      "art": false,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 147,
+      "endMeter": 32
+    },
+    {
+      "art": false,
+      "combo": [
+        "hk",
+        "special"
+      ],
+      "count": 2,
+      "damage": 197,
+      "endMeter": 31
+    },
+    {
+      "art": false,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 334,
+      "endMeter": 13
+    },
+    {
+      "art": true,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 147,
+      "endMeter": 32
+    },
+    {
+      "art": true,
+      "combo": [
+        "hk",
+        "special"
+      ],
+      "count": 2,
+      "damage": 197,
+      "endMeter": 31
+    },
+    {
+      "art": true,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 334,
+      "endMeter": 13
+    }
+  ],
+  "kimi": [
+    {
+      "art": false,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 128,
+      "endMeter": 32
+    },
+    {
+      "art": false,
+      "combo": [
+        "hp",
+        "special"
+      ],
+      "count": 2,
+      "damage": 159,
+      "endMeter": 30
+    },
+    {
+      "art": false,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 282,
+      "endMeter": 13
+    },
+    {
+      "art": true,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 128,
+      "endMeter": 32
+    },
+    {
+      "art": true,
+      "combo": [
+        "hp",
+        "special"
+      ],
+      "count": 2,
+      "damage": 159,
+      "endMeter": 30
+    },
+    {
+      "art": true,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 282,
+      "endMeter": 13
+    }
+  ],
+  "chatgpt": [
+    {
+      "art": false,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 139,
+      "endMeter": 32
+    },
+    {
+      "art": false,
+      "combo": [
+        "hp",
+        "special"
+      ],
+      "count": 2,
+      "damage": 173,
+      "endMeter": 30
+    },
+    {
+      "art": false,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 310,
+      "endMeter": 13
+    },
+    {
+      "art": true,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 139,
+      "endMeter": 32
+    },
+    {
+      "art": true,
+      "combo": [
+        "hp",
+        "special"
+      ],
+      "count": 2,
+      "damage": 173,
+      "endMeter": 30
+    },
+    {
+      "art": true,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 310,
+      "endMeter": 13
+    }
+  ],
+  "gemini": [
+    {
+      "art": false,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 133,
+      "endMeter": 32
+    },
+    {
+      "art": false,
+      "combo": [
+        "hk",
+        "special"
+      ],
+      "count": 2,
+      "damage": 179,
+      "endMeter": 31
+    },
+    {
+      "art": false,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 296,
+      "endMeter": 13
+    },
+    {
+      "art": true,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 133,
+      "endMeter": 32
+    },
+    {
+      "art": true,
+      "combo": [
+        "hk",
+        "special"
+      ],
+      "count": 2,
+      "damage": 179,
+      "endMeter": 31
+    },
+    {
+      "art": true,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 296,
+      "endMeter": 13
+    }
+  ],
+  "qwen": [
+    {
+      "art": false,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 141,
+      "endMeter": 32
+    },
+    {
+      "art": false,
+      "combo": [
+        "hp",
+        "special"
+      ],
+      "count": 2,
+      "damage": 176,
+      "endMeter": 30
+    },
+    {
+      "art": false,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 320,
+      "endMeter": 13
+    },
+    {
+      "art": true,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 141,
+      "endMeter": 32
+    },
+    {
+      "art": true,
+      "combo": [
+        "hp",
+        "special"
+      ],
+      "count": 2,
+      "damage": 176,
+      "endMeter": 30
+    },
+    {
+      "art": true,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 320,
+      "endMeter": 13
+    }
+  ],
+  "glm": [
+    {
+      "art": false,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 141,
+      "endMeter": 32
+    },
+    {
+      "art": false,
+      "combo": [
+        "hk",
+        "special"
+      ],
+      "count": 2,
+      "damage": 189,
+      "endMeter": 31
+    },
+    {
+      "art": false,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 316,
+      "endMeter": 13
+    },
+    {
+      "art": true,
+      "combo": [
+        "c_lk",
+        "c_lp",
+        "special"
+      ],
+      "count": 3,
+      "damage": 141,
+      "endMeter": 32
+    },
+    {
+      "art": true,
+      "combo": [
+        "hk",
+        "special"
+      ],
+      "count": 2,
+      "damage": 189,
+      "endMeter": 31
+    },
+    {
+      "art": true,
+      "combo": [
+        "special",
+        "super"
+      ],
+      "count": 2,
+      "damage": 316,
+      "endMeter": 13
+    }
+  ]
+}

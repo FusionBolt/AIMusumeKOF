@@ -1,0 +1,491 @@
+{
+  "character": "deepseek",
+  "source": "new original proportioned sprite cels; project-only",
+  "standHeight": 378,
+  "sprites": {
+    "idle": {
+      "rect": [
+        8,
+        8,
+        258,
+        388
+      ],
+      "origin": [
+        154,
+        382
+      ]
+    },
+    "lp": {
+      "rect": [
+        274,
+        8,
+        313,
+        388
+      ],
+      "origin": [
+        158,
+        382
+      ],
+      "anchors": {
+        "hit": [
+          307,
+          115
+        ]
+      }
+    },
+    "lk": {
+      "rect": [
+        595,
+        8,
+        337,
+        387
+      ],
+      "origin": [
+        151,
+        382
+      ],
+      "anchors": {
+        "hit": [
+          331,
+          199
+        ]
+      }
+    },
+    "hp": {
+      "rect": [
+        8,
+        404,
+        360,
+        383
+      ],
+      "origin": [
+        168,
+        378
+      ],
+      "anchors": {
+        "hit": [
+          354,
+          110
+        ]
+      }
+    },
+    "hk": {
+      "rect": [
+        376,
+        404,
+        355,
+        392
+      ],
+      "origin": [
+        170,
+        386
+      ],
+      "anchors": {
+        "hit": [
+          350,
+          68
+        ]
+      }
+    },
+    "c_lp": {
+      "rect": [
+        739,
+        404,
+        308,
+        305
+      ],
+      "origin": [
+        172,
+        299
+      ],
+      "anchors": {
+        "hit": [
+          302,
+          138
+        ]
+      }
+    },
+    "c_lk": {
+      "rect": [
+        8,
+        804,
+        351,
+        271
+      ],
+      "origin": [
+        121,
+        266
+      ],
+      "anchors": {
+        "hit": [
+          346,
+          190
+        ]
+      }
+    },
+    "c_hp": {
+      "rect": [
+        367,
+        804,
+        278,
+        280
+      ],
+      "origin": [
+        166,
+        274
+      ],
+      "anchors": {
+        "hit": [
+          261,
+          31
+        ]
+      }
+    },
+    "c_hk": {
+      "rect": [
+        653,
+        804,
+        387,
+        252
+      ],
+      "origin": [
+        150,
+        246
+      ],
+      "anchors": {
+        "hit": [
+          382,
+          210
+        ]
+      }
+    },
+    "walk_a": {
+      "rect": [
+        8,
+        1092,
+        317,
+        386
+      ],
+      "origin": [
+        206,
+        381
+      ],
+      "anchors": {
+        "plant": [
+          102.0,
+          381
+        ]
+      }
+    },
+    "walk_b": {
+      "rect": [
+        333,
+        1092,
+        310,
+        386
+      ],
+      "origin": [
+        175,
+        380
+      ],
+      "anchors": {
+        "plant": [
+          85.0,
+          380
+        ]
+      }
+    },
+    "crouch": {
+      "rect": [
+        651,
+        1092,
+        297,
+        312
+      ],
+      "origin": [
+        180,
+        307
+      ]
+    },
+    "jump": {
+      "rect": [
+        8,
+        1486,
+        275,
+        347
+      ],
+      "origin": [
+        144,
+        344
+      ]
+    },
+    "guard": {
+      "rect": [
+        291,
+        1486,
+        302,
+        399
+      ],
+      "origin": [
+        165,
+        394
+      ]
+    },
+    "hit": {
+      "rect": [
+        601,
+        1486,
+        347,
+        387
+      ],
+      "origin": [
+        178,
+        381
+      ]
+    },
+    "roll": {
+      "rect": [
+        8,
+        1893,
+        285,
+        306
+      ],
+      "origin": [
+        122,
+        300
+      ]
+    },
+    "down": {
+      "rect": [
+        301,
+        1893,
+        524,
+        148
+      ],
+      "origin": [
+        162,
+        143
+      ]
+    },
+    "special": {
+      "rect": [
+        833,
+        1893,
+        343,
+        391
+      ],
+      "origin": [
+        174,
+        385
+      ],
+      "anchors": {
+        "hit": [
+          338,
+          81
+        ]
+      }
+    },
+    "victory": {
+      "rect": [
+        8,
+        2292,
+        237,
+        378
+      ],
+      "origin": [
+        128,
+        377
+      ]
+    }
+  },
+  "animations": {
+    "idle": [
+      {
+        "sprite": "idle",
+        "ticks": 18
+      },
+      {
+        "sprite": "idle",
+        "ticks": 14
+      }
+    ],
+    "lp": [
+      {
+        "sprite": "idle",
+        "ticks": 3
+      },
+      {
+        "sprite": "lp",
+        "ticks": 3
+      },
+      {
+        "sprite": "idle",
+        "ticks": 6
+      }
+    ],
+    "lk": [
+      {
+        "sprite": "idle",
+        "ticks": 4
+      },
+      {
+        "sprite": "lk",
+        "ticks": 4
+      },
+      {
+        "sprite": "idle",
+        "ticks": 7
+      }
+    ],
+    "hp": [
+      {
+        "sprite": "idle",
+        "ticks": 8
+      },
+      {
+        "sprite": "hp",
+        "ticks": 5
+      },
+      {
+        "sprite": "idle",
+        "ticks": 10
+      }
+    ],
+    "hk": [
+      {
+        "sprite": "idle",
+        "ticks": 9
+      },
+      {
+        "sprite": "hk",
+        "ticks": 5
+      },
+      {
+        "sprite": "idle",
+        "ticks": 12
+      }
+    ],
+    "c_lp": [
+      {
+        "sprite": "crouch",
+        "ticks": 3
+      },
+      {
+        "sprite": "c_lp",
+        "ticks": 3
+      },
+      {
+        "sprite": "crouch",
+        "ticks": 5
+      }
+    ],
+    "c_lk": [
+      {
+        "sprite": "crouch",
+        "ticks": 4
+      },
+      {
+        "sprite": "c_lk",
+        "ticks": 4
+      },
+      {
+        "sprite": "crouch",
+        "ticks": 7
+      }
+    ],
+    "c_hp": [
+      {
+        "sprite": "crouch",
+        "ticks": 7
+      },
+      {
+        "sprite": "c_hp",
+        "ticks": 5
+      },
+      {
+        "sprite": "crouch",
+        "ticks": 11
+      }
+    ],
+    "c_hk": [
+      {
+        "sprite": "crouch",
+        "ticks": 8
+      },
+      {
+        "sprite": "c_hk",
+        "ticks": 6
+      },
+      {
+        "sprite": "crouch",
+        "ticks": 12
+      }
+    ],
+    "walk": [
+      {
+        "sprite": "walk_a",
+        "ticks": 7
+      },
+      {
+        "sprite": "walk_b",
+        "ticks": 7
+      }
+    ],
+    "guard": [
+      {
+        "sprite": "guard",
+        "ticks": 10
+      }
+    ],
+    "special": [
+      {
+        "sprite": "idle",
+        "ticks": 9
+      },
+      {
+        "sprite": "special",
+        "ticks": 8
+      },
+      {
+        "sprite": "idle",
+        "ticks": 12
+      }
+    ],
+    "crouch": [
+      {
+        "sprite": "crouch",
+        "ticks": 12
+      }
+    ],
+    "jump": [
+      {
+        "sprite": "jump",
+        "ticks": 12
+      }
+    ],
+    "hit": [
+      {
+        "sprite": "hit",
+        "ticks": 12
+      }
+    ],
+    "roll": [
+      {
+        "sprite": "roll",
+        "ticks": 12
+      }
+    ],
+    "down": [
+      {
+        "sprite": "down",
+        "ticks": 12
+      }
+    ],
+    "victory": [
+      {
+        "sprite": "victory",
+        "ticks": 12
+      }
+    ]
+  }
+}

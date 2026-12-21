@@ -1,0 +1,15 @@
+{
+  "name": "ai-musume-kof",
+  "version": "2.2.1",
+  "private": true,
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  },
+  "optionalDependencies": {
+    "@sparticuz/chromium": "158.0.1"
+  },
+  "scripts": {
+    "test": "node --test tests/rules.test.cjs tests/geometry-routes.test.cjs tests/v21-rules.test.cjs tests/v221-rules.test.cjs",
+    "build": "python3 build.py"
+  }
+}

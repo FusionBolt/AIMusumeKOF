@@ -1,0 +1,12 @@
+夜灯对决 V2.2.1，八位角色可重建工程
+
+• Python 3 运行 python3 build.py（Windows 也可 py -3 build.py），
+  可重建 dist/start.html；无额外依赖或联网。python3 pack.py 可重建游玩 ZIP。
+• 改动在 src/；每位角色的 atlas.json 包含图集格、脚底原点、像素锚点、动作轨。
+  atlas-release.webp 是正式成品所用的图。原始绘制大 PNG 留于制作工作区，不包含于此。
+  如替换角色原画，把 atlas.png 放在同目录、更新 manifest；构建将用 Pillow 转成 WebP。
+• 有 Node.js 可跑 node --test tests/rules.test.cjs tests/geometry-routes.test.cjs。
+• 浏览器回归为可选开发工具：npm install 安装 Playwright。非 Linux 使用已安装的
+  Google Chrome；也可把 LANTERN_CHROMIUM_PATH 指向本机 Chromium。实录另需 FFmpeg。
+  使用源包跑浏览器回归时，旧版对照原图不在这个包内，因为它属于单独版本。
+• 此为用户私人原型资料，不含原作或第三方游戏代码、视频、音轨或 ROM。

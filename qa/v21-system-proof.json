@@ -1,0 +1,597 @@
+{
+  "jump": {
+    "priorFull": 116.23,
+    "full": 134.35,
+    "priorShort": 25.4,
+    "short": 25.4
+  },
+  "shots": [
+    {
+      "role": "claude",
+      "flip": false,
+      "gap": 280,
+      "how": "advance",
+      "damage": 0,
+      "passed": 207.92499999999916,
+      "crossed": {
+        "tick": 30,
+        "feet": 129.67,
+        "low": 137.67,
+        "top": 122,
+        "invulnerable": false,
+        "shift": 90.74999999999943
+      },
+      "blocked": false,
+      "rolled": false,
+      "hit": false
+    },
+    {
+      "role": "claude",
+      "flip": false,
+      "gap": 404,
+      "how": "advance",
+      "damage": 0,
+      "passed": 223.849999999999,
+      "crossed": {
+        "tick": 41,
+        "feet": 134.35,
+        "low": 142.35,
+        "top": 122,
+        "invulnerable": false,
+        "shift": 108.89999999999986
+      },
+      "blocked": false,
+      "rolled": false,
+      "hit": false
+    },
+    {
+      "role": "claude",
+      "flip": true,
+      "gap": 280,
+      "how": "advance",
+      "damage": 0,
+      "passed": 207.92499999999916,
+      "crossed": {
+        "tick": 30,
+        "feet": 129.67,
+        "low": 137.67,
+        "top": 122,
+        "invulnerable": false,
+        "shift": 90.74999999999932
+      },
+      "blocked": false,
+      "rolled": false,
+      "hit": false
+    },
+    {
+      "role": "claude",
+      "flip": true,
+      "gap": 404,
+      "how": "advance",
+      "damage": 0,
+      "passed": 223.84999999999832,
+      "crossed": {
+        "tick": 41,
+        "feet": 134.35,
+        "low": 142.35,
+        "top": 122,
+        "invulnerable": false,
+        "shift": 108.89999999999918
+      },
+      "blocked": false,
+      "rolled": false,
+      "hit": false
+    },
+    {
+      "role": "deepseek",
+      "flip": false,
+      "gap": 280,
+      "how": "advance",
+      "damage": 0,
+      "passed": 207.92499999999916,
+      "crossed": {
+        "tick": 31,
+        "feet": 132.07,
+        "low": 140.07,
+        "top": 122,
+        "invulnerable": false,
+        "shift": 96.79999999999939
+      },
+      "blocked": false,
+      "rolled": false,
+      "hit": false
+    },
+    {
+      "role": "deepseek",
+      "flip": false,
+      "gap": 404,
+      "how": "advance",
+      "damage": 0,
+      "passed": 223.849999999999,
+      "crossed": {
+        "tick": 43,
+        "feet": 133.26999999999998,
+        "low": 141.26999999999998,
+        "top": 122,
+        "invulnerable": false,
+        "shift": 120.99999999999977
+      },
+      "blocked": false,
+      "rolled": false,
+      "hit": false
+    },
+    {
+      "role": "deepseek",
+      "flip": true,
+      "gap": 280,
+      "how": "advance",
+      "damage": 0,
+      "passed": 207.92499999999916,
+      "crossed": {
+        "tick": 31,
+        "feet": 132.07,
+        "low": 140.07,
+        "top": 122,
+        "invulnerable": false,
+        "shift": 96.79999999999927
+      },
+      "blocked": false,
+      "rolled": false,
+      "hit": false
+    },
+    {
+      "role": "deepseek",
+      "flip": true,
+      "gap": 404,
+      "how": "advance",
+      "damage": 0,
+      "passed": 223.84999999999832,
+      "crossed": {
+        "tick": 43,
+        "feet": 133.26999999999998,
+        "low": 141.26999999999998,
+        "top": 122,
+        "invulnerable": false,
+        "shift": 120.99999999999909
+      },
+      "blocked": false,
+      "rolled": false,
+      "hit": false
+    },
+    {
+      "how": "none",
+      "delay": 0,
+      "damage": 100,
+      "passed": 0,
+      "crossed": null,
+      "blocked": false,
+      "rolled": false,
+      "hit": true
+    },
+    {
+      "how": "short",
+      "delay": 18,
+      "damage": 100,
+      "passed": 0,
+      "crossed": null,
+      "blocked": false,
+      "rolled": false,
+      "hit": true
+    },
+    {
+      "how": "full",
+      "delay": 27,
+      "damage": 100,
+      "passed": 0,
+      "crossed": null,
+      "blocked": false,
+      "rolled": false,
+      "hit": true
+    },
+    {
+      "how": "guard",
+      "damage": 8,
+      "passed": 0,
+      "crossed": null,
+      "blocked": true,
+      "rolled": false,
+      "hit": false
+    },
+    {
+      "how": "roll",
+      "damage": 0,
+      "passed": 0,
+      "crossed": {
+        "tick": 21,
+        "feet": 0,
+        "low": 8,
+        "top": 122,
+        "invulnerable": true,
+        "shift": 56
+      },
+      "blocked": false,
+      "rolled": true,
+      "hit": false
+    }
+  ],
+  "target": {
+    "deepseek": [
+      {
+        "flip": false,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk"
+          }
+        ]
+      },
+      {
+        "flip": true,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk"
+          }
+        ]
+      }
+    ],
+    "claude": [
+      {
+        "flip": false,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      },
+      {
+        "flip": true,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      }
+    ],
+    "grok": [
+      {
+        "flip": false,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      },
+      {
+        "flip": true,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      }
+    ],
+    "kimi": [
+      {
+        "flip": false,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk"
+          }
+        ]
+      },
+      {
+        "flip": true,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk"
+          }
+        ]
+      }
+    ],
+    "chatgpt": [
+      {
+        "flip": false,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      },
+      {
+        "flip": true,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      }
+    ],
+    "gemini": [
+      {
+        "flip": false,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      },
+      {
+        "flip": true,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      }
+    ],
+    "qwen": [
+      {
+        "flip": false,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      },
+      {
+        "flip": true,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      }
+    ],
+    "glm": [
+      {
+        "flip": false,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      },
+      {
+        "flip": true,
+        "uses": [
+          {
+            "hit": 1,
+            "damage": 40,
+            "art": "lp:2"
+          },
+          {
+            "hit": 2,
+            "damage": 40,
+            "art": "hp:2"
+          },
+          {
+            "hit": 3,
+            "damage": 50,
+            "art": "hk:2"
+          }
+        ]
+      }
+    ]
+  },
+  "supers": {
+    "deepseek": {
+      "meter": 0,
+      "freeze": 11,
+      "name": "潮线合拢"
+    },
+    "claude": {
+      "meter": 0,
+      "freeze": 11,
+      "name": "未完之卷"
+    },
+    "grok": {
+      "meter": 0,
+      "freeze": 11,
+      "name": "黑曜重幕"
+    },
+    "kimi": {
+      "meter": 0,
+      "freeze": 11,
+      "name": "满月归线"
+    },
+    "chatgpt": {
+      "meter": 0,
+      "freeze": 11,
+      "name": "银龙归潮"
+    },
+    "gemini": {
+      "meter": 0,
+      "freeze": 11,
+      "name": "双星铸域"
+    },
+    "qwen": {
+      "meter": 0,
+      "freeze": 11,
+      "name": "万重流云"
+    },
+    "glm": {
+      "meter": 0,
+      "freeze": 11,
+      "name": "暗面开庭"
+    }
+  }
+}
